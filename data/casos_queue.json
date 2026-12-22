@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:30:00-03:00",
+  "updatedAt": "2026-12-22T16:20:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -162,6 +162,20 @@
         "Facebook",
         "TikTok"
       ],
+      "ready": true
+    
+    },
+    {
+      "id": "dia10",
+      "day": "Dia 10",
+      "name": "Operação Prato / Colares (1977)",
+      "title": "A Força Aérea investigou LUZES sobre Colares... a Operação Prato 😨",
+      "caption": "Uma luz descia do céu, entrava nas casas... e deixava marcas nas pessoas. 🌫️\n\nEm 1977, em Colares, no Pará, moradores relataram objetos luminosos sobre as vilas e os rios. Os feixes atingiam pessoas dentro de casa e em barcos de pesca. O fenômeno ganhou um nome: chupa-chupa.\n\nA médica do posto de saúde relatou pacientes com queimaduras leves e pequenos furos na pele. Então a Força Aérea Brasileira mandou uma equipe para investigar: a Operação Prato.\n\nDurante meses, militares entrevistaram testemunhas, fotografaram luzes e registraram dezenas de observações — inclusive feitas pela própria equipe. Mas o relatório não concluiu o que eram aquelas luzes.\n\nConfusão coletiva, algo militar... ou algo que ninguém conseguiu explicar? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#mistério #casosreais #operacaoprato #colares #ovni #históriasdemistério #curiosidades #suspense #shorts #fyp",
+      "comment": "Confusão coletiva, algo militar ou algo inexplicável? Quero ler sua teoria 👇",
+      "date": "2026-12-24T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia10-operacao-prato.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia10-capa-limpa.jpg",
+      "scheduledNetworks": ["YouTube", "Instagram", "Facebook", "TikTok"],
       "ready": true
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:20:00-03:00",
+  "updatedAt": "2026-12-23T16:25:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -175,6 +175,19 @@
       "date": "2026-12-24T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia10-operacao-prato.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia10-capa-limpa.jpg",
+      "scheduledNetworks": ["YouTube", "Instagram", "Facebook", "TikTok"],
+      "ready": true
+    },
+    {
+      "id": "dia11",
+      "day": "Dia 11",
+      "name": "Passagem Dyatlov (1959)",
+      "title": "Nove fugiram da barraca para a neve... a Passagem Dyatlov 😨",
+      "caption": "Nove excursionistas cortaram a própria barraca por dentro... e fugiram para a neve, quase sem roupa. 🌫️\n\nNa noite de 1º para 2 de fevereiro de 1959, o grupo liderado por Igor Dyatlov acampava nos montes Urais, na antiga União Soviética. Eram excursionistas experientes, acostumados ao frio extremo.\n\nSemanas depois, as buscas encontraram a barraca vazia, semienterrada, rasgada de dentro para fora. Comida e roupas ficaram para trás. Pegadas desciam a encosta em direção à floresta — muitas só de meia, ou descalças.\n\nOs nove foram encontrados espalhados pela neve. A maioria morreu de hipotermia; alguns tinham ferimentos graves. A investigação da época terminou sem culpados.\n\nDécadas depois, uma nova investigação apontou uma pequena avalanche como explicação mais provável. Mas, sem sobreviventes, a verdade daquela noite continua em disputa.\n\nAvalanche, pânico... ou algo que ninguém conseguiu explicar? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#mistério #casosreais #dyatlov #passagemdyatlov #históriasdemistério #neve #suspense #shorts #fyp",
+      "comment": "Avalanche, pânico ou algo inexplicável? Quero ler sua teoria 👇",
+      "date": "2026-12-25T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia11-passagem-dyatlov.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia11-capa-limpa.jpg",
       "scheduledNetworks": ["YouTube", "Instagram", "Facebook", "TikTok"],
       "ready": true
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:20:00-03:00",
+  "updatedAt": "2026-12-23T08:20:00-03:00",
   "videos": [
     {
       "id": "2026-12-21-12h-serpente",
@@ -63,6 +63,40 @@
       "date": "2026-12-22T18:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-22-18h-sansao-leao.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-22-18h-sansao-leao.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-23-12h-davi-pedra",
+      "day": "23/12 · 12h",
+      "name": "Davi derrubou Golias com uma única pedra? (1Sm 17)",
+      "title": "Davi derrubou Golias com uma única pedra? 🪨 #shorts",
+      "caption": "Davi derrubou Golias com uma única pedra? 🪨 Em 1 Samuel 17, os exércitos de Israel e dos filisteus estavam frente a frente no vale de Elá, e o gigante Golias desafiava Israel havia quarenta dias. Davi era um jovem pastor que tinha ido levar comida aos irmãos no acampamento. Ele pegou o cajado, escolheu cinco pedras lisas no riacho e foi ao encontro do gigante só com a funda. A pedra atingiu a testa de Golias, e ele caiu com o rosto em terra. E você: imaginava que foi uma pedra só? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo do canal conta a história de Davi e Golias por inteiro. Segue o Fé Todo Dia: amanhã tem outra história. 🙏 #biblia #davi #golias #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-23T12:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-23-12h-davi-pedra.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-23-12h-davi-pedra.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-23-18h-davi-armadura",
+      "day": "23/12 · 18h",
+      "name": "Davi recusou a armadura do rei Saul (1Sm 17)",
+      "title": "Davi recusou a armadura do rei? 🛡️ #shorts",
+      "caption": "Davi recusou a armadura do rei antes de enfrentar Golias? 🛡️ Em 1 Samuel 17, o rei Saul vestiu Davi com a própria armadura: capacete de bronze e couraça. Davi tentou andar, mas não conseguiu — ele nunca tinha usado aquilo. Então tirou tudo, pegou o cajado, cinco pedras lisas no riacho e a funda de pastor. Golias ainda zombou dele por vir só com um cajado. Mesmo assim, foi assim, sem armadura nenhuma, que Davi venceu o gigante. E você: teria coragem de ir sem armadura? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo do canal conta a história de Davi e Golias por inteiro. Segue o Fé Todo Dia: amanhã tem outra história. 🙏 #biblia #davi #golias #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-23T18:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-23-18h-davi-armadura.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-23-18h-davi-armadura.jpg",
       "scheduledNetworks": [
         "TikTok",
         "YouTube",

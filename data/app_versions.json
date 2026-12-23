@@ -1,1 +1,20 @@
-{"casos":{"versionCode":8,"versionName":"1.7","apkUrl":"https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/v1.7/casos-sem-resposta-helper.apk","notes":"Botão para marcar todas as redes como postadas de uma vez."},"radar":{"versionCode":4,"versionName":"1.3","apkUrl":"https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/radar-v1.3/radar-helper-calendario.apk","notes":"Botão para marcar todas as redes como postadas de uma vez."}}
+{
+  "casos": {
+    "versionCode": 8,
+    "versionName": "1.7",
+    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/v1.7/casos-sem-resposta-helper.apk",
+    "notes": "Botão para marcar todas as redes como postadas de uma vez."
+  },
+  "radar": {
+    "versionCode": 4,
+    "versionName": "1.3",
+    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/radar-v1.3/radar-helper-calendario.apk",
+    "notes": "Botão para marcar todas as redes como postadas de uma vez."
+  },
+  "fe": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/fe-v1.0/fe-todo-dia-helper.apk",
+    "notes": "Primeira versão: calendário com os Shorts do Fé Todo Dia para postar no Kwai."
+  }
+}

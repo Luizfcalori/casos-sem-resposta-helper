@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:25:00-03:00",
+  "updatedAt": "2026-12-24T16:40:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -163,7 +163,6 @@
         "TikTok"
       ],
       "ready": true
-    
     },
     {
       "id": "dia10",
@@ -175,7 +174,12 @@
       "date": "2026-12-24T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia10-operacao-prato.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia10-capa-limpa.jpg",
-      "scheduledNetworks": ["YouTube", "Instagram", "Facebook", "TikTok"],
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
       "ready": true
     },
     {
@@ -188,7 +192,30 @@
       "date": "2026-12-25T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia11-passagem-dyatlov.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia11-capa-limpa.jpg",
-      "scheduledNetworks": ["YouTube", "Instagram", "Facebook", "TikTok"],
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia12",
+      "day": "Dia 12",
+      "name": "Lusitânia (1915)",
+      "title": "1.959 pessoas, um torpedo, 18 minutos... o Lusitânia 😨",
+      "caption": "1.959 pessoas a bordo. Um torpedo. 18 minutos. E algo explodiu lá dentro. 🌊\n\n7 de maio de 1915, Primeira Guerra Mundial. O transatlântico britânico Lusitânia ia de Nova York para Liverpool quando, perto da costa da Irlanda, o submarino alemão U-20 disparou um único torpedo.\n\nSegundos depois, uma segunda explosão, muito maior, sacudiu o navio por dentro. O Lusitânia inclinou rápido e afundou em apenas dezoito minutos. Muitos botes nem conseguiram ser baixados, e 1.198 pessoas morreram.\n\nMas o que causou aquela segunda explosão? Poeira de carvão dos depósitos quase vazios? A ruptura de uma caldeira? Ou a munição que havia no porão? Até hoje, ninguém provou.\n\nNa sua opinião, o que explodiu? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#mistério #casosreais #lusitania #navio #históriasdemistério #curiosidades #suspense #shorts #fyp",
+      "comment": "Na sua opinião, o que explodiu? Quero ler sua teoria 👇",
+      "date": "2026-12-26T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia12-lusitania.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia12-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
       "ready": true
     }
   ]

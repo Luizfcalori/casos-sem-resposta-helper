@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T08:20:00-03:00",
+  "updatedAt": "2026-12-24T08:35:00-03:00",
   "videos": [
     {
       "id": "2026-12-21-12h-serpente",
@@ -97,6 +97,40 @@
       "date": "2026-12-23T18:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-23-18h-davi-armadura.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-23-18h-davi-armadura.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-24-12h-pastores",
+      "day": "24/12 · 12h",
+      "name": "O anúncio aos pastores (Lucas 2)",
+      "title": "Os primeiros a saber não foram reis, foram pastores ⭐ #shorts",
+      "caption": "Os primeiros a saber do nascimento de Jesus não foram reis: foram pastores no campo ⭐ Em Lucas 2, eles guardavam os rebanhos à noite, perto de Belém, quando um anjo anunciou boas notícias de grande alegria: tinha nascido o Salvador. O sinal era um bebê enrolado em panos, deitado numa manjedoura. Os pastores correram até Belém, encontraram Maria, José e o menino, e contaram a todos. Por que pastores, e não autoridades? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a noite em que Jesus nasceu. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #natal #pastores #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-24T12:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-24-12h-pastores.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-24-12h-pastores.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-24-18h-manjedoura",
+      "day": "24/12 · 18h",
+      "name": "Sem lugar na hospedaria: a manjedoura (Lucas 2)",
+      "title": "Sem lugar na hospedaria: o que era a manjedoura? ⭐ #shorts",
+      "caption": "Sem lugar na hospedaria: por que Jesus foi deitado numa manjedoura? ⭐ Em Lucas 2, José e Maria viajaram até Belém para o recenseamento, e lá chegou o tempo de o menino nascer. Maria o envolveu em panos e o deitou numa manjedoura — que não era berço: era o cocho onde se colocava comida para os animais. Repare: Lucas não fala em estábulo, gruta nem animais ao redor; esses detalhes vieram da tradição ao longo dos séculos. Você imaginava a manjedoura assim? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a noite em que Jesus nasceu. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #natal #manjedoura #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-24T18:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-24-18h-manjedoura.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-24-18h-manjedoura.jpg",
       "scheduledNetworks": [
         "TikTok",
         "YouTube",

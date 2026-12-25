@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:35:00-03:00",
+  "updatedAt": "2026-12-25T08:25:00-03:00",
   "videos": [
     {
       "id": "2026-12-21-12h-serpente",
@@ -135,6 +135,42 @@
         "TikTok",
         "YouTube",
         "Facebook"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-25-12h-magos",
+      "day": "25/12 · 12h",
+      "name": "Quantos eram os magos? A Bíblia não diz que eram três (Mt 2)",
+      "title": "Quantos eram os magos? A Bíblia não diz que eram três ⭐ #shorts",
+      "caption": "Quantos eram os magos que visitaram Jesus? A Bíblia não diz que eram três ⭐ Em Mateus 2, eles são chamados apenas de magos vindos do Oriente: seguiram a estrela, passaram por Herodes em Jerusalém e encontraram o menino com Maria em Belém. Repare: são três presentes — ouro, incenso e mirra — mas o texto nunca diz quantos magos eram, nem que eram reis. O número três e os nomes vieram da tradição, séculos depois. Você imaginava isso? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta quem eram os magos do Oriente. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #natal #magos #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-25T12:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-25-12h-magos.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-25-12h-magos.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook",
+        "Instagram"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-25-18h-presentes",
+      "day": "25/12 · 18h",
+      "name": "Ouro, incenso e mirra — o significado de cada presente (Mt 2)",
+      "title": "Ouro, incenso e mirra: o que significam? ⭐ #shorts",
+      "caption": "Ouro, incenso e mirra: por que presentes tão estranhos para um bebê? ⭐ Em Mateus 2, os magos abrem os seus tesouros diante do menino: ouro, metal de reis; incenso, resina queimada na adoração no templo; e mirra, perfume precioso usado também no sepultamento. Repare: Mateus só lista os presentes, sem explicar o significado. Séculos depois, a tradição passou a ler o ouro como sinal do rei, o incenso de Deus e a mirra da morte de Jesus — interpretação antiga, mas tradição, não texto bíblico. Qual presente mais te surpreende? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta quem eram os magos do Oriente. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #natal #magos #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+      "comment": "",
+      "date": "2026-12-25T18:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-25-18h-presentes.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-25-18h-presentes.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook",
+        "Instagram"
       ],
       "ready": true
     }

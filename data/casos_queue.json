@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:40:00-03:00",
+  "updatedAt": "2026-12-25T19:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -210,6 +210,24 @@
       "date": "2026-12-26T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia12-lusitania.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia12-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia13",
+      "day": "Dia 13",
+      "name": "Voo Varig 967 (1979)",
+      "title": "Um Boeing SUMIU com 53 quadros milionários... o Varig 967 😨",
+      "caption": "Um Boeing brasileiro sumiu sobre o Pacífico. Seis homens, 53 quadros milionários — e nenhum destroço. Nunca. ✈️\n\n30 de janeiro de 1979. O voo Varig 967, um cargueiro Boeing 707, decolou de Tóquio rumo a Los Angeles e depois ao Rio de Janeiro, com seis tripulantes a bordo.\n\nNa carga, 53 quadros de Manabu Mabe voltavam de uma exposição no Japão, avaliados em mais de US$ 1,24 milhão na época.\n\nCerca de trinta minutos depois da decolagem, o contato por rádio foi perdido sobre o oceano Pacífico. As buscas não encontraram nada: nenhum destroço, nenhum corpo, nenhum quadro. Jamais.\n\nSem destroços para examinar, a causa nunca foi determinada. Falha, incêndio, explosão... tudo continua sendo hipótese.\n\nNa sua opinião, o que aconteceu com o Varig 967? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#mistério #casosreais #varig967 #aviao #históriasdemistério #curiosidades #suspense #shorts #fyp",
+      "comment": "Na sua opinião, o que aconteceu com o Varig 967? Quero ler sua teoria 👇",
+      "date": "2026-12-27T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia13-varig-967.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia13-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

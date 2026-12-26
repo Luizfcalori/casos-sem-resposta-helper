@@ -1,9 +1,9 @@
 {
   "casos": {
-    "versionCode": 8,
-    "versionName": "1.7",
-    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/v1.7/casos-sem-resposta-helper.apk",
-    "notes": "Botão para marcar todas as redes como postadas de uma vez."
+    "versionCode": 9,
+    "versionName": "1.8",
+    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/v1.8/casos-sem-resposta-helper.apk",
+    "notes": "Correção do aviso repetido de atualização da mesma versão."
   },
   "radar": {
     "versionCode": 5,

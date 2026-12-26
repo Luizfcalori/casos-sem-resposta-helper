@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T19:10:00-03:00",
+  "updatedAt": "2026-12-26T16:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -228,6 +228,24 @@
       "date": "2026-12-27T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia13-varig-967.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia13-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia14",
+      "day": "Dia 14",
+      "name": "Voo 19 (1945)",
+      "title": "Cinco aviões decolaram... e NENHUM voltou 😨 o Voo 19",
+      "caption": "Cinco aviões decolaram. Nenhum voltou. E o avião enviado para resgatá-los também sumiu. ✈️\n\n5 de dezembro de 1945, Flórida. O Voo 19 era um treinamento de navegação da Marinha dos Estados Unidos: cinco bombardeiros Avenger, catorze homens a bordo.\n\nCerca de uma hora e meia depois, o líder avisou pelo rádio que estavam perdidos — e que as bússolas tinham parado de funcionar. A noite caiu, o tempo piorou, o combustível foi acabando. A última transmissão foi ouvida por volta das sete da noite.\n\nEntão um hidroavião de resgate decolou com treze homens para procurá-los. Menos de meia hora depois, ele também desapareceu.\n\nCentenas de aviões e navios vasculharam o Atlântico e o Golfo do México. Nenhum destroço, nenhum corpo, nenhum dos seis aviões jamais foi encontrado.\n\nA Marinha apontou erro de navegação e pouso forçado no mar... mas isso continua sendo hipótese.\n\nNa sua opinião, o que aconteceu com o Voo 19? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#voo19 #casosreais #misterios #triangulodasbermudas",
+      "comment": "Na sua opinião, o que aconteceu com o Voo 19? Quero ler sua teoria 👇",
+      "date": "2026-12-28T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia14-voo-19.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia14-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

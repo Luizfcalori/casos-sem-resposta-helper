@@ -12,9 +12,9 @@
     "notes": "Correção do aviso repetido de atualização da mesma versão."
   },
   "fe": {
-    "versionCode": 2,
-    "versionName": "1.1",
-    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/fe-v1.1/fe-todo-dia-helper.apk",
-    "notes": "Correção do aviso repetido de atualização da mesma versão."
+    "versionCode": 3,
+    "versionName": "1.2",
+    "apkUrl": "https://github.com/Luizfcalori/casos-sem-resposta-helper/releases/download/fe-v1.2/fe-todo-dia-helper.apk",
+    "notes": "Vídeos do dia um abaixo do outro, igual ao Radar."
   }
 }

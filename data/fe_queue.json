@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:25:00-03:00",
+  "updatedAt": "2026-12-26T08:18:23.212308-03:00",
   "videos": [
     {
       "id": "2026-12-21-12h-serpente",
@@ -166,6 +166,40 @@
       "date": "2026-12-25T18:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-25-18h-presentes.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-25-18h-presentes.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook",
+        "Instagram"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-26-12h-mar-vermelho",
+      "day": "26/12 · 12h",
+      "name": "O Mar Vermelho se abriu mesmo? (Êx 14)",
+      "title": "O Mar Vermelho se abriu mesmo? 🌊 #shorts",
+      "caption": "O Mar Vermelho se abriu mesmo? 🌊 Em Êxodo 14, o povo de Israel estava encurralado: atrás, o exército do faraó; na frente, só mar. Moisés estendeu a mão, um vento forte soprou a noite inteira e as águas se dividiram — o povo atravessou em terra seca, com as águas como um muro dos dois lados. Repare: a Bíblia fala em vento a noite toda, não num estalo instantâneo como nos filmes. Onde foi essa travessia? Pesquisadores discutem até hoje. E você: como imagina essa travessia? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história de Moisés por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #marvermelho #moises #curiosidadesbiblicas #historiabiblica",
+      "date": "2026-12-26T12:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-26-12h-mar-vermelho.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-26-12h-mar-vermelho.jpg",
+      "scheduledNetworks": [
+        "TikTok",
+        "YouTube",
+        "Facebook",
+        "Instagram"
+      ],
+      "ready": true
+    },
+    {
+      "id": "2026-12-26-18h-sarca-ardente",
+      "day": "26/12 · 18h",
+      "name": "A sarça que queimava e não se consumia (Êx 3)",
+      "title": "A sarça que queimava e não se consumia 🔥 #shorts",
+      "caption": "Uma sarça pegando fogo, mas sem se queimar? 🔥 Em Êxodo 3, Moisés cuidava do rebanho do sogro, perto do monte Horebe, quando viu um arbusto em chamas — e o fogo não consumia a sarça. Curioso, ele se aproximou e ouviu uma voz chamando o seu nome, mandando tirar as sandálias porque aquele lugar era terra santa. Foi ali que Moisés recebeu a missão de tirar o povo do Egito — e tentou recusar várias vezes. Repare: um dos maiores líderes da Bíblia começou tentando fugir da missão. E você: teria coragem de se aproximar? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história de Moisés por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #sarcaardente #moises #curiosidadesbiblicas #historiabiblica",
+      "date": "2026-12-26T18:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-26-18h-sarca-ardente.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-26-18h-sarca-ardente.jpg",
       "scheduledNetworks": [
         "TikTok",
         "YouTube",

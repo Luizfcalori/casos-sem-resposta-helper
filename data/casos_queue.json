@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:10:00-03:00",
+  "updatedAt": "2026-12-27T16:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -246,6 +246,24 @@
       "date": "2026-12-28T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia14-voo-19.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia14-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia15",
+      "day": "Dia 15",
+      "name": "D. B. Cooper (1971)",
+      "title": "Pulou do avião com 200 mil dólares... D. B. Cooper 😨",
+      "caption": "Um homem sequestrou um avião, pegou 200 mil dólares... e pulou de paraquedas no meio da noite. ✈️\n\n24 de novembro de 1971, Estados Unidos. Ele comprou a passagem com o nome Dan Cooper, num voo de Portland para Seattle. Depois da decolagem, entregou um bilhete à comissária dizendo que tinha uma bomba na maleta.\n\nExigiu 200 mil dólares em notas de vinte e quatro paraquedas. Em Seattle, recebeu o dinheiro, libertou os 36 passageiros e mandou o avião decolar de novo — baixo, devagar, com a escada traseira abaixada.\n\nPor volta das oito da noite, sobre uma floresta chuvosa, ele desceu a escada... e saltou. Quando o avião pousou em Reno, Cooper, o dinheiro e dois paraquedas tinham sumido.\n\nO FBI investigou por 45 anos e nunca descobriu quem ele era. Em 1980, um menino achou quase 6 mil dólares apodrecidos na margem de um rio: eram notas do resgate. Mas o resto do dinheiro nunca apareceu. Nem o corpo. Nem o paraquedas.\n\nEle sobreviveu ao salto e fugiu... ou morreu naquela floresta? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#dbcooper #casosreais #misterios #sequestro",
+      "comment": "Ele sobreviveu ao salto ou morreu na floresta? Quero ler sua teoria 👇",
+      "date": "2026-12-29T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia15-db-cooper.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia15-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T16:10:00-03:00",
+  "updatedAt": "2026-12-28T19:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -264,6 +264,24 @@
       "date": "2026-12-29T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia15-db-cooper.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia15-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia16",
+      "day": "Dia 16",
+      "name": "Caso Roswell (1947)",
+      "title": "O Exército anunciou um DISCO VOADOR em Roswell... e voltou atrás 😨",
+      "caption": "O Exército anunciou um disco voador capturado... e no dia seguinte disse que era só um balão. 🛸\n\nJulho de 1947, perto de Roswell, no Novo México. O fazendeiro Mac Brazel encontrou destroços espalhados pelo pasto: papel metálico, borracha, fita e varetas leves. Ele avisou o xerife, que chamou a base aérea.\n\nEm 8 de julho, a própria base anunciou à imprensa que tinha recuperado um disco voador. A manchete correu o mundo — mas, em menos de um dia, veio a correção: era um balão meteorológico.\n\nO caso foi esquecido por mais de trinta anos, até o major Jesse Marcel, que recolheu os destroços, dizer em 1978 que aquilo não era da Terra.\n\nEm 1994, a Força Aérea admitiu outra coisa: era um balão espião secreto do Projeto Mogul, feito para detectar testes nucleares soviéticos. Ou seja, a primeira explicação também era mentira, para esconder o projeto.\n\nNunca apareceu prova de nave nem de corpos. Mas a troca de versões alimenta a lenda até hoje.\n\nBalão espião mal explicado... ou encobrimento de algo maior? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#roswell #casosreais #misterios #ovni",
+      "comment": "Balão espião mal explicado ou encobrimento? Quero ler sua teoria 👇",
+      "date": "2026-12-30T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia16-roswell.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia16-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

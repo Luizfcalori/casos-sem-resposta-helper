@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T08:44:30.829549-03:00",
+ "updatedAt": "2026-12-29T08:19:10.384398-03:00",
  "videos": [
   {
    "id": "2026-12-21-12h-serpente",
@@ -272,6 +272,42 @@
    "date": "2026-12-28T18:00:00-03:00",
    "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-28-18h-elias-corvos.mp4",
    "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-28-18h-elias-corvos.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-29-12h-pedro-aguas",
+   "day": "29/12 · 12h",
+   "name": "Pedro andou sobre as águas? (Mt 14)",
+   "title": "Pedro andou sobre as águas? 🌊 #shorts",
+   "caption": "Pedro andou sobre as águas? 🌊 Em Mateus 14, os discípulos estavam num barco no meio do mar, com vento contrário, quando viram Jesus andando sobre as águas e acharam que era um fantasma. Pedro fez um pedido ousado: \"Senhor, se és tu, manda-me ir ao teu encontro sobre as águas\". Jesus respondeu \"vem\" — e, segundo o relato, Pedro desceu do barco e andou sobre as águas. Mas, ao reparar na força do vento, teve medo, começou a afundar e gritou: \"Senhor, salva-me!\". Jesus estendeu a mão e o segurou. Repare: Pedro foi o único que saiu do barco naquela noite. E você: teria coragem de sair do barco? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história de Pedro por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #pedro #jesus #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-29T12:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-29-12h-pedro-aguas.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-29-12h-pedro-aguas.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-29-18h-pedro-negou",
+   "day": "29/12 · 18h",
+   "name": "Pedro negou Jesus três vezes? (Mt 26)",
+   "title": "Pedro negou Jesus três vezes? 🐓 #shorts",
+   "caption": "Pedro jurou que nunca abandonaria Jesus — e, horas depois, negou conhecê-lo três vezes 🐓 Em Mateus 26, Pedro disse que, mesmo que todos abandonassem Jesus, ele nunca abandonaria. Jesus avisou: \"antes que o galo cante, você me negará três vezes\". Naquela noite, Jesus foi preso e Pedro o seguiu de longe, até o pátio do sumo sacerdote. Junto à fogueira, foi reconhecido três vezes — e negou as três, a última com juramentos. Na mesma hora, o galo cantou. Pedro se lembrou das palavras de Jesus, saiu dali e chorou amargamente. E você: já conhecia esse detalhe do galo? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história de Pedro por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #pedro #galo #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-29T18:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-29-18h-pedro-negou.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-29-18h-pedro-negou.jpg",
    "scheduledNetworks": [
     "TikTok",
     "YouTube",

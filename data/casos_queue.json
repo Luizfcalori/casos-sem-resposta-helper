@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:10:00-03:00",
+  "updatedAt": "2026-12-29T16:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -282,6 +282,24 @@
       "date": "2026-12-30T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia16-roswell.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia16-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia17",
+      "day": "Dia 17",
+      "name": "Manuscrito Voynich (século XV)",
+      "title": "NINGUÉM consegue ler este livro de 600 anos 😨",
+      "caption": "Um livro de 600 anos... e ninguém no mundo consegue ler uma única palavra dele. 📖\n\nÉ o Manuscrito Voynich: cerca de 240 páginas escritas à mão, numa língua que não existe em nenhum outro lugar. O pergaminho foi datado por radiocarbono entre 1404 e 1438 — ou seja, o livro é medieval de verdade.\n\nNas páginas, plantas que ninguém identifica, diagramas de estrelas e desenhos estranhos de banhos e tubos. Em 1912, o livreiro Wilfrid Voynich comprou o manuscrito de uma coleção jesuíta perto de Roma.\n\nDesde então, criptógrafos que decifraram códigos de guerra tentaram e falharam. Computadores já analisaram cada símbolo, sem nenhuma tradução aceita até hoje.\n\nAs hipóteses vão de língua perdida e código secreto até uma farsa medieval muito bem feita. Mas o texto tem padrões de língua de verdade.\n\nHoje ele fica guardado na biblioteca de livros raros da Universidade Yale, nos Estados Unidos. Seis séculos depois, a pergunta continua: o que está escrito ali?\n\nLíngua perdida, código secreto ou farsa genial? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#voynich #casosreais #misterios #livro\n",
+      "comment": "Língua perdida, código secreto ou farsa genial? Quero ler sua teoria 👇",
+      "date": "2026-12-31T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia17-voynich.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia17-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

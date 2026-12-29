@@ -1,0 +1,16 @@
+name: rename-dia17
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mv -f videos/dia17-voynich-helper.mp4 videos/dia17-voynich.mp4
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A
+          git commit -m "Rename dia17 video to dia17-voynich.mp4"
+          git push

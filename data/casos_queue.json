@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:10:00-03:00",
+  "updatedAt": "2026-12-30T16:20:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -300,6 +300,24 @@
       "date": "2026-12-31T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia17-voynich.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia17-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia18",
+      "day": "Dia 18",
+      "name": "Linhas de Nazca (c. 500 a.C.–500 d.C.)",
+      "title": "Desenhos gigantes que SÓ aparecem do céu 😨 as Linhas de Nazca",
+      "caption": "Desenhos gigantes no deserto... que só aparecem direito vistos do céu. 🏜️\n\nSão as Linhas de Nazca, no sul do Peru: um beija-flor, um macaco, uma aranha e dezenas de outros animais desenhados na terra há cerca de dois mil anos, entre 500 antes de Cristo e 500 depois de Cristo.\n\nPara desenhar, o povo de Nazca só removeu as pedras escuras da superfície e expôs a terra clara embaixo. Algumas figuras passam de cem metros — e somando todas as linhas, são mais de mil e trezentos quilômetros.\n\nDo chão, você vê só um risco no meio das pedras. A figura inteira só aparece de cima. E quem desenhou nunca pôde ver a própria obra completa, porque não existia avião naquela época.\n\nEntão, para quem eram esses desenhos? As hipóteses vão de calendário astronômico e caminhos de procissão até pedidos de água e chuva aos deuses. Em 2024, uma inteligência artificial analisando imagens aéreas ainda encontrou mais de trezentas figuras novas.\n\nRitual, calendário ou outra coisa? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#linhasdenazca #casosreais #misterios #peru\n",
+      "comment": "Ritual, calendário ou mensagem para quem olhasse do céu? Quero ler sua teoria 👇",
+      "date": "2027-01-01T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia18-linhas-de-nazca.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia18-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T08:19:10.384398-03:00",
+ "updatedAt": "2026-12-30T08:15:47.187225-03:00",
  "videos": [
   {
    "id": "2026-12-21-12h-serpente",
@@ -308,6 +308,42 @@
    "comment": "",
    "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-29-18h-pedro-negou.mp4",
    "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-29-18h-pedro-negou.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-30-12h-criacao-luz",
+   "day": "30/12 · 12h",
+   "name": "A luz veio antes do sol? (Gn 1)",
+   "title": "A luz veio antes do sol? ☀️ #shorts",
+   "caption": "A luz apareceu antes do sol? ☀️ Em Gênesis 1, no primeiro dia Deus diz \"haja luz\" e separa o dia da noite. No segundo dia, o céu é separado das águas; no terceiro, surgem a terra seca, os mares e as plantas. Repare: já havia luz, dia e noite antes de qualquer estrela aparecer no relato. Só no quarto dia são colocados o sol, a lua e as estrelas, para marcar dias, estações e anos. No quinto dia vêm os peixes e as aves; no sexto, os animais e o ser humano. E você: já tinha reparado nessa ordem? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a criação em sete dias por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #criacao #genesis #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-30T12:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-30-12h-criacao-luz.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-30-12h-criacao-luz.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-30-18h-criacao-setimo-dia",
+   "day": "30/12 · 18h",
+   "name": "Por que Deus descansou no sétimo dia? (Gn 1–2)",
+   "title": "Por que Deus descansou no sétimo dia? 🌿 #shorts",
+   "caption": "Por que Deus descansou no sétimo dia? Será que ele estava cansado? 🌿 Em Gênesis 1, a criação avança dia após dia até o ser humano, no sexto dia — e a cada etapa o relato repete que Deus viu que era bom. No fim do sexto dia, a avaliação muda: tudo era muito bom. Então, em Gênesis 2, o sétimo dia chega sem nenhuma obra nova: Deus descansou, abençoou o sétimo dia e o santificou. Repare: descansar aqui não parece cansaço, é o sinal de que a obra estava completa. Séculos depois, esse descanso virou referência para o dia de repouso do povo de Israel. E você: já sabia por que o sétimo dia é diferente? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a criação em sete dias por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #setimodia #genesis #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-30T18:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-30-18h-criacao-setimo-dia.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-30-18h-criacao-setimo-dia.jpg",
    "scheduledNetworks": [
     "TikTok",
     "YouTube",

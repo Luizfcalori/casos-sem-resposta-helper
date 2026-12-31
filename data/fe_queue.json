@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T08:15:47.187225-03:00",
+ "updatedAt": "2026-12-31T08:18:06.119900-03:00",
  "videos": [
   {
    "id": "2026-12-21-12h-serpente",
@@ -344,6 +344,42 @@
    "comment": "",
    "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-30-18h-criacao-setimo-dia.mp4",
    "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-30-18h-criacao-setimo-dia.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-31-12h-arca-tamanho",
+   "day": "31/12 · 12h",
+   "name": "Qual era o tamanho real da arca de Noé? (Gn 6)",
+   "title": "Qual era o tamanho real da arca de Noé? 🚢 #shorts",
+   "caption": "Qual era o tamanho real da arca de Noé? 🚢 A Bíblia dá as medidas exatas em Gênesis 6: 300 côvados de comprimento, 50 de largura e 30 de altura. Com o côvado comum, isso dá cerca de 135 metros de comprimento, 23 de largura e 14 de altura — mais ou menos um campo de futebol de comprimento. O material era madeira de gofer, calafetada com betume por dentro e por fora, com três andares, uma abertura perto do teto e uma única porta lateral. Repare: não tinha vela, nem leme, nem remo — não era um navio para navegar, era uma caixa gigante para flutuar. E você: imaginava esse tamanho? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história da arca de Noé por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #arcadenoe #noe #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-31T12:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-31-12h-arca-tamanho.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-31-12h-arca-tamanho.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2026-12-31-18h-arca-ano",
+   "day": "31/12 · 18h",
+   "name": "Choveu 40 dias, mas Noé ficou mais de um ano na arca? (Gn 7–8)",
+   "title": "Choveu 40 dias, mas foi mais de um ano na arca? 🌧️ #shorts",
+   "caption": "A chuva do dilúvio durou 40 dias — mas quanto tempo Noé ficou dentro da arca? 🌧️ Em Gênesis 7 e 8, a chuva para, mas as águas continuam altas por meses: o relato fala em 150 dias de águas predominando, até começarem a baixar. Noé soltou primeiro um corvo e depois uma pomba, que voltou sem ter onde pousar; sete dias depois, ela voltou com uma folha de oliveira no bico. Pelas datas do próprio texto, do dia em que entraram até o dia em que saíram passou mais de um ano. E você: já sabia disso? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a história da arca de Noé por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #diluvio #arcadenoe #curiosidadesbiblicas #historiabiblica",
+   "date": "2026-12-31T18:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-31-18h-arca-ano.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-31-18h-arca-ano.jpg",
    "scheduledNetworks": [
     "TikTok",
     "YouTube",

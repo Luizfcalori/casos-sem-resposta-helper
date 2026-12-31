@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:20:00-03:00",
+  "updatedAt": "2026-12-31T16:10:00-03:00",
   "videos": [
     {
       "id": "dia1",
@@ -318,6 +318,24 @@
       "date": "2027-01-01T19:00:00-03:00",
       "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia18-linhas-de-nazca.mp4",
       "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia18-capa-limpa.jpg",
+      "scheduledNetworks": [
+        "YouTube",
+        "Instagram",
+        "Facebook",
+        "TikTok"
+      ],
+      "ready": true
+    },
+    {
+      "id": "dia19",
+      "day": "Dia 19",
+      "name": "Cidade Perdida de Z (1925)",
+      "title": "Ele entrou na Amazônia e NUNCA voltou 😨 a Cidade Perdida de Z",
+      "caption": "Três homens entraram na floresta amazônica... e nunca mais saíram. 🌿\n\nEm 1925, o explorador britânico Percy Fawcett procurava uma cidade perdida no Mato Grosso, que ele chamava de apenas uma letra: Z. Ele acreditava que uma civilização antiga tinha existido no coração da Amazônia — e um documento português de 1753, o Manuscrito 512, descrevia ruínas de pedra no interior do Brasil.\n\nEm abril de 1925, Fawcett partiu de Cuiabá com o filho Jack e o amigo Raleigh Rimmel. Em 29 de maio, enviou a última carta, dizendo que ninguém precisava temer o fracasso. Depois disso, silêncio: os três nunca mais foram vistos.\n\nAo longo de um século, centenas de buscas tentaram descobrir o que aconteceu. Ossos atribuídos a Fawcett em 1952 mostraram não ser dele. As hipóteses vão de doença e fome até um conflito com povos indígenas da região.\n\nMas há um detalhe: no Xingu, arqueólogos encontraram vestígios de grandes povoados antigos, com ruas e praças. Talvez Fawcett estivesse errado sobre a cidade... mas certo sobre a civilização.\n\nE você: ele achou a cidade Z ou a floresta guardou o segredo? Comenta aqui 👇\nE hoje, às 20h30, tem o caso completo aqui no canal. Segue o Casos Sem Resposta 🕯️\n\n#mistério #casosreais #cidadeperdidadez #amazonia #históriasdemistério #curiosidades #suspense #shorts #fyp",
+      "comment": "Ele achou a cidade Z ou a floresta guardou o segredo? Quero ler sua teoria 👇",
+      "date": "2027-01-02T19:00:00-03:00",
+      "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos/dia19-cidade-perdida-de-z.mp4",
+      "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas/dia19-capa-limpa.jpg",
       "scheduledNetworks": [
         "YouTube",
         "Instagram",

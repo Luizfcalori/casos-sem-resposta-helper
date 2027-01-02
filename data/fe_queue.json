@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T08:18:06.119900-03:00",
+ "updatedAt": "2027-01-02T08:12:11.050909-03:00",
  "videos": [
   {
    "id": "2026-12-21-12h-serpente",
@@ -380,6 +380,78 @@
    "comment": "",
    "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2026-12-31-18h-arca-ano.mp4",
    "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2026-12-31-18h-arca-ano.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2027-01-01-12h-dez-pragas",
+   "day": "01/01 · 12h",
+   "name": "Por que foram dez pragas no Egito, e não uma só? (Êx 7–12)",
+   "title": "Por que foram dez pragas, e não uma só? 🐸 #shorts",
+   "caption": "Por que foram dez pragas no Egito, e não uma só? 🐸 Em Êxodo 7 a 12, Moisés pede ao faraó que deixe o povo de Israel partir — e o faraó recusa, praga após praga. Primeiro o Nilo como sangue, depois rãs, mosquitos, moscas, peste no gado, úlceras, chuva de pedras, gafanhotos e trevas por três dias. A cada praga, o faraó prometia liberar o povo, mas voltava atrás quando o alívio chegava. Só a décima praga fez o faraó finalmente mandar Israel partir. Qual praga você acha mais impressionante? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta as dez pragas por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #dezpragas #moises #curiosidadesbiblicas #historiabiblica",
+   "date": "2027-01-01T12:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2027-01-01-12h-dez-pragas.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2027-01-01-12h-dez-pragas.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2027-01-01-18h-sangue-portas",
+   "day": "01/01 · 18h",
+   "name": "Por que sangue nas portas na última noite no Egito? (Êx 12)",
+   "title": "Por que sangue nas portas na última noite? 🐑 #shorts",
+   "caption": "Por que os israelitas passaram sangue nas portas na última noite no Egito? 🐑 Em Êxodo 12, Moisés anuncia a décima praga, e cada família escolhe um cordeiro sem defeito. Com um ramo de hissopo, o sangue era passado nas laterais e na parte de cima da porta. Dentro de casa, a família comia o cordeiro assado, com pão sem fermento e ervas amargas, vestida e pronta para partir. Segundo o relato, as casas marcadas foram poupadas, e ainda de madrugada o faraó mandou o povo sair de uma vez. Foi assim que nasceu a Páscoa. Você já sabia o significado do sangue nas portas? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta as dez pragas por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #pascoa #dezpragas #curiosidadesbiblicas #historiabiblica",
+   "date": "2027-01-01T18:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2027-01-01-18h-sangue-portas.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2027-01-01-18h-sangue-portas.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2027-01-02-12h-filho-heranca",
+   "day": "02/01 · 12h",
+   "name": "O filho pródigo pediu a herança com o pai ainda vivo? (Lc 15)",
+   "title": "Pediu a herança com o pai ainda vivo? 😮 #shorts",
+   "caption": "O filho pródigo pediu a herança com o pai ainda vivo? 😮 Em Lucas 15, o filho mais novo pede ao pai a parte da herança que lhe cabia — e muitos leem esse pedido como uma ofensa grave, como tratar o pai como se ele já tivesse morrido. Mesmo assim, o pai dividiu os bens. O filho viajou para longe, gastou tudo, passou fome cuidando de porcos e ensaiou um discurso de arrependimento. Mas, quando ainda estava longe, o pai o viu, correu ao encontro dele e o abraçou, sem esperar o discurso terminar. Você imaginava um pai correndo assim? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a parábola do filho pródigo por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #filhoprodigo #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+   "date": "2027-01-02T12:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2027-01-02-12h-filho-heranca.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2027-01-02-12h-filho-heranca.jpg",
+   "scheduledNetworks": [
+    "TikTok",
+    "YouTube",
+    "Facebook",
+    "Instagram"
+   ],
+   "ready": true
+  },
+  {
+   "id": "2027-01-02-18h-filho-irmao",
+   "day": "02/01 · 18h",
+   "name": "O irmão mais velho ficou de fora da festa? (Lc 15)",
+   "title": "O irmão que ficou de fora da festa? 🎉 #shorts",
+   "caption": "O irmão mais velho ficou de fora da festa do filho pródigo? 🎉 Em Lucas 15, enquanto o filho mais novo gastava a herança longe de casa, o mais velho ficou trabalhando no campo. Ao voltar, ouviu música e danças, soube que o pai tinha mandado matar o bezerro cevado e ficou indignado, recusando-se a entrar. O pai saiu para conversar com ele e respondeu: \"filho, você está sempre comigo, e tudo o que é meu é seu\". E a parábola termina sem dizer se o irmão mais velho entrou na festa. E você: entraria? Comenta aqui 👇 E hoje, às 19h30, o vídeo longo conta a parábola do filho pródigo por inteiro. Segue o Fé Todo Dia, porque amanhã tem outra história. 🙏 #biblia #parabolas #fetododia #historiasdabiblia #curiosidadesbiblicas #fe #historia",
+   "date": "2027-01-02T18:00:00-03:00",
+   "comment": "",
+   "videoUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/videos-fe/2027-01-02-18h-filho-irmao.mp4",
+   "posterUrl": "https://raw.githubusercontent.com/Luizfcalori/casos-sem-resposta-helper/main/capas-fe/2027-01-02-18h-filho-irmao.jpg",
    "scheduledNetworks": [
     "TikTok",
     "YouTube",
